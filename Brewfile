@@ -54,6 +54,7 @@ brew 'witr'
 brew 'tmux'
 brew 'yq'
 brew 'dprint'
+brew 'pre-commit'
 
 brew 'rs/tap/jaggr'
 brew 'rs/tap/jplot' if OS.mac?
